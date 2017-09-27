@@ -1,0 +1,1 @@
+El sistema de eventos de una ventana es simple. La clase abstracta `WindowEvent` es una clase que implementa todos los eventos posibles de una ventana, pero no hacen nada. Usted debe crear una clase que extienda de esta
